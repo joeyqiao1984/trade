@@ -1,0 +1,2 @@
+strategy,entry_utc,exit_utc,qty,entry_raw,exit_raw,gross_pnl,fees,slippage,funding,net_pnl,reason
+mu_trend_reclaim,2026-04-14T13:30:00+00:00,2026-07-06T13:30:00+00:00,20.63,435.99,1008.87,11818.5144,22.3511644071,14.903730899998298,1413.9608387449996,10367.298665947901,two_daily_closes_below_ema20

@@ -1,0 +1,2 @@
+strategy,entry_utc,exit_utc,qty,entry_raw,exit_raw,gross_pnl,fees,slippage,funding,net_pnl,reason
+nbis_trend_reclaim,2026-05-01T13:30:00+00:00,2026-07-06T13:30:00+00:00,63.63,141.37,216.92,4807.246499999999,17.0966918075625,11.398996349998537,751.6085304482999,4027.1422813941376,two_daily_closes_below_ema20
